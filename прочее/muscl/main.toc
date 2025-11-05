@@ -1,0 +1,11 @@
+\babel@toc {russian}{}\relax 
+\contentsline {section}{\numberline {1}Введение}{1}{section.1}%
+\contentsline {section}{\numberline {2}Основная идея: что мы решаем}{1}{section.2}%
+\contentsline {section}{\numberline {3}Потоковый подход (метод Годунова)}{2}{section.3}%
+\contentsline {section}{\numberline {4}Как повысить точность: идея MUSCL}{2}{section.4}%
+\contentsline {section}{\numberline {5}Главная проблема: осцилляции около разрывов}{2}{section.5}%
+\contentsline {section}{\numberline {6}Решение: ограничители наклона (slope limiters)}{2}{section.6}%
+\contentsline {section}{\numberline {7}Пошаговый алгоритм MUSCL}{3}{section.7}%
+\contentsline {section}{\numberline {8}Пример: уравнение Бюргерса}{3}{section.8}%
+\contentsline {section}{\numberline {9}Комментарии и интуиция}{3}{section.9}%
+\contentsline {section}{\numberline {10}Заключение}{4}{section.10}%

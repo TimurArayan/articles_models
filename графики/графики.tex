@@ -1,0 +1,80 @@
+\documentclass[a4paper,landscape,12pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[russian]{babel}
+\usepackage{graphicx}
+\usepackage{geometry}
+\usepackage{amsmath}
+\geometry{margin=1.5cm}
+
+\begin{document}
+	
+	\subsection*{Рисунок 5, явная схема (РК), с фильтром / без фильтра }
+	\begin{center}
+		\includegraphics[width=0.85\textwidth]{figure5_explicit_filter.png}\\[0.7em]
+		\includegraphics[width=0.85\textwidth]{figure5_explicit_nofilter.png}
+	\end{center}
+	
+	\newpage
+	\subsection*{Рисунок 5, неявная схема ($\sigma=0.5$), с фильтром / без фильтра }
+	\begin{center}
+		\includegraphics[width=0.85\textwidth]{figure5_implicit_filter.png}\\[0.7em]
+		\includegraphics[width=0.85\textwidth]{figure5_implicit_filter.png}
+	\end{center}
+	
+	\newpage
+	\subsection*{Рисунок 5, метод характеристик}
+	\begin{center}
+		\includegraphics[width=1\textwidth]{figure5_moc.png}
+	\end{center}
+	
+	\newpage
+	\subsection*{Рисунок 2, явная схема (РК), с фильтром / без фильтра, CFL = 1}
+	\begin{center}
+		\includegraphics[width=0.62\textwidth]{figure2_explicit_filter_cfl1.png}\\[0.7em]
+		\includegraphics[width=0.62\textwidth]{figure2_explicit_nofilter_cfl1.png}
+	\end{center}
+	
+	\newpage
+	\subsection*{Рисунок 2, явная схема (РК), с фильтром / без фильтра, CFL = 0.8}
+	\begin{center}
+		\includegraphics[width=0.62\textwidth]{figure2_explicit_filter_cfl08.png}\\[0.7em]
+		\includegraphics[width=0.62\textwidth]{figure2_explicit_nofilter_cfl08.png}
+	\end{center}
+	
+	\newpage
+	\subsection*{Рисунок 2, неявная схема ($\sigma=0.5$), с фильтром / без фильтра }
+	\begin{center}
+		\includegraphics[width=0.62\textwidth]{figure2_implicit_filter_sigmahalf.png}\\[0.7em]
+		\includegraphics[width=0.62\textwidth]{figure2_implicit_nofilter_sigmahalf.png}
+	\end{center}
+	
+	\newpage
+	\subsection*{Рисунок 2, неявная схема ($\sigma=1$), с фильтром}
+	\begin{center}
+		\includegraphics[width=1\textwidth]{figure2_implicit_filter_sigma1.png}
+	\end{center}
+	
+	\newpage
+	\subsection*{Рисунок 2, метод характеристик}
+	\begin{center}
+		\includegraphics[width=1\textwidth]{figure2_moc.png}
+	\end{center}
+	
+	\newpage
+	\subsection*{Рисунок 3, явная схема (РК), с фильтром / без фильтра, CFL = 1}
+	\begin{center}
+		\includegraphics[width=0.48\textwidth]{figure3_explicit_filter.png}
+		\hfill
+		\includegraphics[width=0.48\textwidth]{figure3_explicit_nofilter.png}
+	\end{center}
+	
+	\newpage
+	\subsection*{Рисунок 3, эталон, метод характеристик}
+	\begin{center}
+		\includegraphics[width=0.48\textwidth]{etalon.png}
+		\hfill
+		\includegraphics[width=0.48\textwidth]{figure3_moc.png}
+	\end{center}
+	
+\end{document}

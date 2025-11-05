@@ -1,0 +1,14 @@
+\babel@toc {russian}{}\relax 
+\contentsline {section}{\numberline {1}Введение}{1}{section.1}%
+\contentsline {section}{\numberline {2}Линейное уравнение переноса}{2}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Характеристики и решение}{2}{subsection.2.1}%
+\contentsline {section}{\numberline {3}Квази--линейные уравнения первого порядка}{2}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Метод характеристик для уравнения \eqref {eq:quasi0}}{3}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Формирование разрывов (шоков)}{3}{subsection.3.2}%
+\contentsline {section}{\numberline {4}Уравнение Бюргерса}{3}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Пример: разрыв для кусочно-линейного профиля}{4}{subsection.4.1}%
+\contentsline {section}{\numberline {5}Системы гиперболических уравнений}{4}{section.5}%
+\contentsline {section}{\numberline {6}Начально-краевые задачи и совместимость условий}{5}{section.6}%
+\contentsline {section}{\numberline {7}Практические замечания и ограничения}{5}{section.7}%
+\contentsline {section}{\numberline {8}Краткое пошаговое руководство метода характеристик}{5}{section.8}%
+\contentsline {section}{\numberline {9}Заключение}{5}{section.9}%
